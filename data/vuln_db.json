@@ -1,0 +1,27 @@
+{
+  "Apache": [
+    {
+      "product": "Apache HTTP Server",
+      "version": "2.4.49",
+      "match": "Apache/2.4.49",
+      "cve": "CVE-2021-41773",
+      "note": "Path traversal vulnerability (example)"
+    },
+    {
+      "product": "Apache HTTP Server",
+      "version": "2.4.50",
+      "match": "Apache/2.4.50",
+      "cve": "CVE-2021-XXXXX",
+      "note": "Example entry"
+    }
+  ],
+  "OpenSSH": [
+    {
+      "product": "OpenSSH",
+      "version": "7.2",
+      "match": "OpenSSH_7.2",
+      "cve": "CVE-2016-0777",
+      "note": "Example entry"
+    }
+  ]
+}
